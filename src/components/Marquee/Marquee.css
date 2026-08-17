@@ -1,0 +1,30 @@
+.marquee-wrapper {
+  background-color: var(--accent-color);
+  padding: 20px 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee {
+  display: inline-block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.marquee span {
+  padding-right: 20px;
+}
+
+@media (max-width: 768px) {
+  .marquee {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .marquee {
+    font-size: 0.9rem;
+  }
+}

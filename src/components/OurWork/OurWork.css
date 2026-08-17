@@ -1,0 +1,72 @@
+.work {
+  padding: 60px 0 0;
+}
+
+.work-heading {
+  margin-bottom: 50px;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0; /* Строго без отступов, как в макете */
+}
+
+.work-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 40px;
+}
+
+.work-item:nth-child(1) {
+  background-color: #432E8B;
+}
+
+.work-item:nth-child(2) {
+  background-color: #A74A1A;
+}
+
+.work-item:nth-child(3) {
+  background-color: #3857DD;
+}
+
+.work-item img {
+  width: 80%;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.work-banner {
+  background-color: var(--accent-color);
+  padding: 30px;
+  text-align: center;
+}
+
+.btn-view-all {
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.5);
+  padding: 12px 40px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .work-item {
+    padding: 40px 30px;
+  }
+
+  .work-item img {
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .work-item {
+    padding: 30px 20px;
+  }
+}

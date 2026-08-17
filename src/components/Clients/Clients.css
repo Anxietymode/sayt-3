@@ -1,0 +1,44 @@
+.clients {
+  padding: 60px 0;
+}
+
+.clients-title {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+
+.clients-logos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.clients-logos span {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .clients-logos {
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .clients-logos span {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .clients-logos {
+    gap: 20px;
+  }
+
+  .clients-logos span {
+    font-size: 1rem;
+  }
+}
